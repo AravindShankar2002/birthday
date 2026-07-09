@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stars"></div>
+
+<section class="page active" id="gift">
+<div class="giftbox" onclick="openGift()">
+<div class="lid"></div><div class="box"></div>
+<p>Tap the Gift 🎁</p>
+</div>
+</section>
+
+<section class="page" id="cake">
+<h2>Make a wish... 🎂</h2>
+<div class="cake">
+<div id="flame">🔥</div>
+<div class="candle"></div>
+<div class="layer l3"></div><div class="layer l2"></div><div class="layer l1"></div>
+</div>
+<p id="count">Blowing candle in 5...</p>
+</section>
+
+<section class="page" id="child">
+<h2>The Little Princess 👧</h2>
+<img src="assets/childhood.jpg">
+<p>She had no idea she'd become my favorite person.</p>
+<button onclick="next('gallery')">Continue</button>
+</section>
+
+<section class="page" id="gallery">
+<h2>Our Journey ❤️</h2>
+<div class="gallery">
+<img src="assets/photo1.jpg">
+<img src="assets/photo2.jpg">
+<img src="assets/photo3.jpg">
+</div>
+<button onclick="next('letter')">Read Letter 💌</button>
+</section>
+
+<section class="page" id="letter">
+<div class="paper"><h2>To My Love ❤️</h2><p id="typing"></p></div>
+<button onclick="next('finale')" id="finishBtn" style="display:none">Final Surprise ✨</button>
+</section>
+
+<section class="page" id="finale">
+<h1>I Love You ❤️</h1>
+<h3 id="langs"></h3>
+<canvas id="fw"></canvas>
+<p>Happy Birthday, My Love.</p>
+</section>
+
+<audio id="bg" src="assets/music.mp3" loop></audio>
+<script src="script.js"></script>
+</body></html>

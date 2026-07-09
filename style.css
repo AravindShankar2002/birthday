@@ -1,0 +1,14 @@
+body{margin:0;font-family:system-ui;background:#0f1020;color:#fff;overflow:hidden}
+.page{display:none;height:100vh;justify-content:center;align-items:center;flex-direction:column;text-align:center;padding:20px}
+.active{display:flex;animation:f .8s}@keyframes f{from{opacity:0;transform:scale(.95)}to{opacity:1}
+}
+button{padding:12px 24px;border:none;border-radius:30px;background:#ff4d88;color:#fff}
+.giftbox{cursor:pointer}.box{width:160px;height:120px;background:#d22}.lid{width:170px;height:30px;background:#f55;margin:auto}
+.cake{position:relative;width:180px;height:180px}.layer{position:absolute;background:pink;border-radius:10px;height:45px}
+.l1{bottom:0;left:20px;right:20px}.l2{bottom:45px;left:35px;right:35px}.l3{bottom:90px;left:50px;right:50px}
+.candle{position:absolute;width:10px;height:45px;background:#fff;left:85px;top:10px}
+#flame{position:absolute;left:80px;top:-8px}
+img{max-width:85%;border-radius:18px;margin:8px;box-shadow:0 10px 25px #0006}
+.gallery{display:flex;overflow:auto;gap:10px}
+.paper{background:#fff;color:#222;padding:20px;border-radius:18px;max-width:380px}
+#fw{position:fixed;inset:0;pointer-events:none}
